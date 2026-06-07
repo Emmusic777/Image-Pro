@@ -1,0 +1,6 @@
+{
+  "name": "Image Pro",
+  "description": "Premium native Android app for local Image/PDF compression and format conversion.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
